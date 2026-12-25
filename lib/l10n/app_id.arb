@@ -1,0 +1,14 @@
+{
+  "@@locale": "id",
+  "appName": "KAKI LIMA Pedagang",
+  "welcomeTitle": "Jualan jadi gampang",
+  "welcomeSubtitle": "Pembeli di sekitar bisa melihat lapak Anda. Pesanan masuk langsung ke HP ini.",
+  "welcomeStart": "Masuk",
+  "comingSoon": "Segera hadir",
+  "devApiInfo": "Mode dev · API: {url}",
+  "@devApiInfo": {
+    "placeholders": {
+      "url": {"type": "String"}
+    }
+  }
+}
