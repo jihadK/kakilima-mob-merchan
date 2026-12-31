@@ -13,20 +13,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get appName => 'KAKI LIMA Pedagang';
 
   @override
-  String get welcomeTitle => 'Jualan jadi gampang';
+  String get splashBadge => 'Pedagang';
 
   @override
-  String get welcomeSubtitle =>
-      'Pembeli di sekitar bisa melihat lapak Anda. Pesanan masuk langsung ke HP ini.';
+  String get loginBrandSub => 'Pedagang';
 
   @override
-  String get welcomeStart => 'Masuk';
+  String get loginTitle => 'Masuk untuk mulai jualan';
 
   @override
-  String get comingSoon => 'Segera hadir';
-
-  @override
-  String devApiInfo(String url) {
-    return 'Mode dev · API: $url';
-  }
+  String get loginLead =>
+      'Ketik nomor HP Anda. Kami kirim kode lewat WhatsApp.';
 }

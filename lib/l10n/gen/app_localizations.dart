@@ -97,35 +97,29 @@ abstract class AppLocalizations {
   /// **'KAKI LIMA Pedagang'**
   String get appName;
 
-  /// No description provided for @welcomeTitle.
+  /// No description provided for @splashBadge.
   ///
   /// In id, this message translates to:
-  /// **'Jualan jadi gampang'**
-  String get welcomeTitle;
+  /// **'Pedagang'**
+  String get splashBadge;
 
-  /// No description provided for @welcomeSubtitle.
+  /// No description provided for @loginBrandSub.
   ///
   /// In id, this message translates to:
-  /// **'Pembeli di sekitar bisa melihat lapak Anda. Pesanan masuk langsung ke HP ini.'**
-  String get welcomeSubtitle;
+  /// **'Pedagang'**
+  String get loginBrandSub;
 
-  /// No description provided for @welcomeStart.
+  /// No description provided for @loginTitle.
   ///
   /// In id, this message translates to:
-  /// **'Masuk'**
-  String get welcomeStart;
+  /// **'Masuk untuk mulai jualan'**
+  String get loginTitle;
 
-  /// No description provided for @comingSoon.
+  /// No description provided for @loginLead.
   ///
   /// In id, this message translates to:
-  /// **'Segera hadir'**
-  String get comingSoon;
-
-  /// No description provided for @devApiInfo.
-  ///
-  /// In id, this message translates to:
-  /// **'Mode dev · API: {url}'**
-  String devApiInfo(String url);
+  /// **'Ketik nomor HP Anda. Kami kirim kode lewat WhatsApp.'**
+  String get loginLead;
 }
 
 class _AppLocalizationsDelegate

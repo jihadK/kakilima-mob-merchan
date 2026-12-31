@@ -1,4 +1,5 @@
-import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show GlobalCupertinoLocalizations;
 import 'package:flutter_localizations/flutter_localizations.dart'
     show GlobalWidgetsLocalizations;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -17,14 +18,14 @@ class MerchantApp extends ConsumerWidget {
       onGenerateTitle: (context) => AppLocalizations.of(context).appName,
       debugShowCheckedModeBanner: false,
       theme: KlTheme.merchant(),
-      darkTheme: KlTheme.merchant(
-          brightness: Brightness.dark),
+      darkTheme: KlTheme.merchant(brightness: Brightness.dark),
       // DESIGN_SYSTEM §9: bawaan terang untuk pedagang (terbaca di bawah matahari).
       themeMode: ThemeMode.light,
       locale: const Locale('id'),
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
+        KlLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
