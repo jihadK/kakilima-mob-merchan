@@ -6,17 +6,21 @@ plugins {
 
 android {
     namespace = "id.kakilima.merchant"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications & permission_handler butuh compileSdk 37.
+    compileSdk = maxOf(37, flutter.compileSdkVersion)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        // flutter_local_notifications (kanal kl_lokasi) butuh desugaring java.time.
+        isCoreLibraryDesugaringEnabled = true
     }
 
     defaultConfig {
         applicationId = "id.kakilima.merchant"
-        minSdk = flutter.minSdkVersion
+        // Geofence + layanan latar lokasi (PLAN-02 §0.4) butuh API 24+.
+        minSdk = maxOf(24, flutter.minSdkVersion)
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
@@ -57,4 +61,8 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 }
